@@ -93,3 +93,6 @@ By outcome:
 ## License
 
 MIT
+
+Copyright (c) 2026 gomsb143
+
